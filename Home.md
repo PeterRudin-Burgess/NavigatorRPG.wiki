@@ -1,3 +1,3 @@
 # Welcome to the Navigator RPG wiki!
 ## Errata
-Page 11
+First Printing April 2020
